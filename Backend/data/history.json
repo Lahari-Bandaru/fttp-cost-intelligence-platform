@@ -1,0 +1,544 @@
+[
+  {
+    "totalCost": 42152.28,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 30000,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 24000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1800.0,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 4215.23,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.1,
+    "confidence": 0.92,
+    "anomalies": [],
+    "recommendations": [
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 26400,
+        "savingsPercent": 75
+      },
+      {
+        "suggestion": "Consider rerouting through flatter terrain to reduce risk-adjusted costs.",
+        "savings": 3515.23,
+        "savingsPercent": 10
+      }
+    ],
+    "input": {
+      "locationType": "suburban",
+      "terrain": "marshy",
+      "infrastructure": "aerial",
+      "distance": 12
+    },
+    "timestamp": 1774948675499
+  },
+  {
+    "totalCost": 53303.12,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 62500,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 50000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1000,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 10660.62,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.2,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (25 km) may increase cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Switching to aerial deployment reduces infrastructure cost significantly.",
+        "savings": 107500,
+        "savingsPercent": 277
+      },
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 55000,
+        "savingsPercent": 142
+      },
+      {
+        "suggestion": "Phased deployment in segments may reduce upfront capital requirements.",
+        "savings": 1940.16,
+        "savingsPercent": 5
+      }
+    ],
+    "input": {
+      "locationType": "rural",
+      "terrain": "flat",
+      "infrastructure": "underground",
+      "distance": 25
+    },
+    "timestamp": 1774948715995
+  },
+  {
+    "totalCost": 50240.57,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 50000,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 40000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1300.0,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 10048.11,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.2,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "critical",
+        "message": "Underground deployment in difficult terrain significantly increases cost."
+      },
+      {
+        "type": "critical",
+        "message": "Underground deployment in hilly terrain significantly increases cost."
+      },
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (20 km) may increase cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Switching to aerial deployment reduces infrastructure cost significantly.",
+        "savings": 86000,
+        "savingsPercent": 225
+      },
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 44000,
+        "savingsPercent": 115
+      },
+      {
+        "suggestion": "Consider rerouting through flatter terrain to reduce risk-adjusted costs.",
+        "savings": 3824.06,
+        "savingsPercent": 10
+      }
+    ],
+    "input": {
+      "locationType": "urban",
+      "terrain": "hilly",
+      "infrastructure": "underground",
+      "distance": 20
+    },
+    "timestamp": 1774948752721
+  },
+  {
+    "totalCost": 54502.29,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 62500,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 50000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1300.0,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 10900.46,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.2,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "critical",
+        "message": "Underground deployment in difficult terrain significantly increases cost."
+      },
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (25 km) may increase cost."
+      },
+      {
+        "type": "critical",
+        "message": "Underground deployment in hilly terrain significantly increases cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Switching to aerial deployment reduces infrastructure cost significantly.",
+        "savings": 107500,
+        "savingsPercent": 269
+      },
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 55000,
+        "savingsPercent": 137
+      },
+      {
+        "suggestion": "Consider rerouting through flatter terrain to reduce risk-adjusted costs.",
+        "savings": 4000.23,
+        "savingsPercent": 10
+      },
+      {
+        "suggestion": "Phased deployment in segments may reduce upfront capital requirements.",
+        "savings": 2000.11,
+        "savingsPercent": 5
+      }
+    ],
+    "input": {
+      "locationType": "rural",
+      "terrain": "hilly",
+      "infrastructure": "underground",
+      "distance": 25
+    },
+    "timestamp": 1774948845381
+  },
+  {
+    "totalCost": 46496.74,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 62500,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 50000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1000,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 4649.67,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.1,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (25 km) may increase cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 55000,
+        "savingsPercent": 167
+      },
+      {
+        "suggestion": "Phased deployment in segments may reduce upfront capital requirements.",
+        "savings": 1649.84,
+        "savingsPercent": 5
+      }
+    ],
+    "input": {
+      "locationType": "rural",
+      "terrain": "flat",
+      "infrastructure": "aerial",
+      "distance": 25
+    },
+    "timestamp": 1774948847974
+  },
+  {
+    "totalCost": 108299.2,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 343986.55,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 275189.24,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1000,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 21659.84,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.2,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (>50km) may require additional relay infrastructure."
+      },
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (137.5946202544301 km) may increase cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Switching to aerial deployment reduces infrastructure cost significantly.",
+        "savings": 591656.87,
+        "savingsPercent": 1578
+      },
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 302708.16,
+        "savingsPercent": 807
+      }
+    ],
+    "input": {
+      "locationType": "urban",
+      "terrain": "flat",
+      "infrastructure": "underground",
+      "distance": 137.5946202544301
+    },
+    "timestamp": 1774948957877
+  },
+  {
+    "totalCost": 43320.74,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 37441.23,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 29952.99,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1300.0,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 4332.07,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.1,
+    "confidence": 0.92,
+    "anomalies": [],
+    "recommendations": [
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 32948.28,
+        "savingsPercent": 95
+      },
+      {
+        "suggestion": "Consider rerouting through flatter terrain to reduce risk-adjusted costs.",
+        "savings": 3483.25,
+        "savingsPercent": 10
+      }
+    ],
+    "input": {
+      "locationType": "urban",
+      "terrain": "hilly",
+      "infrastructure": "hybrid",
+      "distance": 14.976492744769041
+    },
+    "timestamp": 1774949059528
+  },
+  {
+    "totalCost": 24502.29,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 10547.13,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 8437.7,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1300.0,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 2450.23,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.1,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Cost is 50% lower than similar past projects (avg \u00a343,320)."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 9281.47,
+        "savingsPercent": 43
+      }
+    ],
+    "input": {
+      "locationType": "urban",
+      "terrain": "hilly",
+      "infrastructure": "hybrid",
+      "distance": 4.218851206539889
+    },
+    "timestamp": 1774949126990
+  },
+  {
+    "totalCost": 102923.04,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 317324.71,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 253859.77,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1000,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 20584.61,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.2,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Cost is 52% lower than similar past projects (avg \u00a379,269)."
+      },
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (>50km) may require additional relay infrastructure."
+      },
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (126.92988387138348 km) may increase cost."
+      }
+    ],
+    "recommendations": [
+      {
+        "suggestion": "Switching to aerial deployment reduces infrastructure cost significantly.",
+        "savings": 545798.5,
+        "savingsPercent": 1457
+      },
+      {
+        "suggestion": "Using existing duct infrastructure (if available) could yield major savings.",
+        "savings": 279245.74,
+        "savingsPercent": 745
+      }
+    ],
+    "input": {
+      "locationType": "urban",
+      "terrain": "flat",
+      "infrastructure": "underground",
+      "distance": 126.92988387138348
+    },
+    "timestamp": 1774949214087
+  },
+  {
+    "totalCost": 47754.81,
+    "breakdown": [
+      {
+        "label": "Base Fiber Cost",
+        "value": 65000,
+        "color": "#22c55e"
+      },
+      {
+        "label": "Infrastructure",
+        "value": 52000,
+        "color": "#6366f1"
+      },
+      {
+        "label": "Labor",
+        "value": 1000,
+        "color": "#f59e0b"
+      },
+      {
+        "label": "Risk Adjustment",
+        "value": 4775.48,
+        "color": "#ef4444"
+      }
+    ],
+    "riskScore": 0.1,
+    "confidence": 0.92,
+    "anomalies": [
+      {
+        "type": "warning",
+        "message": "Long-distance deployment (26 km) may increase cost."
+      }
+    ],
+    "recommendations": [],
+    "input": {
+      "locationType": "urban",
+      "terrain": "flat",
+      "infrastructure": "existing_duct",
+      "distance": 26
+    },
+    "timestamp": 1774949286523
+  }
+]
